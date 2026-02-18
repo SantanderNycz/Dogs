@@ -1,16 +1,82 @@
-# React + Vite
+# 🐶 Dogs
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Um projeto **front-end em React + Vite** que serve como interface de aplicação sobre cães — com rotas, autenticação e componentes reutilizáveis.
 
-Currently, two official plugins are available:
+Este repositório contém a base de um app moderno em React, com roteamento, proteção de rotas, gerenciamento de sessão de usuário e páginas para exibição de fotos e perfil de usuários.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Tecnologias
 
-## React Compiler
+O projeto foi construído com as seguintes tecnologias:
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** — Biblioteca principal para a interface;
+- **Vite** — Ferramenta de build moderna e ultrarrápida;
+- **React Router DOM** — Navegação por rotas no app;
+- **Prop-Types** — Verificação de tipos para componentes;
+- **Victory** — Biblioteca de gráficos e visualizações;
+- **ESLint** — Linters para manter o código limpo e consistente.:contentReference[oaicite:2]{index=2}
 
-## Expanding the ESLint configuration
+## 🧠 Estrutura do Projeto
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+O app segue uma arquitetura baseada em **componentes React**, com:
+
+📁 **src/**  
+Contain os componentes, rotas e lógica do app (ex.: `Home`, `Login`, `User`, `Photo`, `UserProfile`, layouts como `Header` e `Footer`, além de um contexto de usuário `UserContext`).:contentReference[oaicite:3]{index=3}
+
+📁 **public/**  
+Arquivos públicos, incluindo `index.html` (carregador do app).:contentReference[oaicite:4]{index=4}
+
+## ⭐ Funcionalidades Principais
+
+Embora o README original ainda não esteja preenchido, este projeto já tem:
+
+- Roteamento entre páginas (p. ex. Home, Login, Perfil);
+- Área de Login e Logout;
+- Proteção de rotas (acesso apenas para usuários autenticados);
+- Componentes para exibir fotos;
+- Espaço dedicado a perfis de usuário;
+- Layout padrão com **Header** e **Footer**.:contentReference[oaicite:5]{index=5}
+
+> ⚠️ A descrição completa muda conforme novas features ou endpoints forem definidos.
+
+## 📦 Scripts disponíveis
+
+Use os comandos abaixo para rodar o projeto localmente:
+
+```bash
+# instalar dependências
+npm install
+```
+
+```bash
+# iniciar em modo de desenvolvimento
+npm run dev
+```
+
+```bash
+# gerar build para produção
+npm run build
+```
+
+```bash
+# pré-visualizar versão de produção
+npm run preview
+```
+
+## 🛠 Pré-requisitos
+
+Node.js (versão 14+)
+
+```bash
+npm ou yarn
+```
+
+## 🗺️ Progresso & Próximos Passos
+
+Este projeto está em desenvolvimento e exige trabalho contínuo para adicionar:
+
+✔ Integração com API externa (para buscar dados de cães)
+✔ Página de listagem e detalhes de raças/cães
+✔ Local Storage ou autenticação real via backend
+✔ Estilização responsiva e UI/UX polido
+
+Contribuições e sugestões são bem-vindas! 😊
